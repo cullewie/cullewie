@@ -1,6 +1,6 @@
 <p align="center"><img src="banner.gif" width="100%" alt="cullewie"></p>
 
-<p align="center">CS2 için Windows ve PC ayarları. Her değişiklik ölçülerek.</p>
+<p align="center">CS2 için Windows ve PC ayarları</p>
 
 ### Araçlar
 
