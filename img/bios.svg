@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96">
 <defs><linearGradient id="g" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#1c5a6c"/><stop offset="1" stop-color="#6cc3dc"/></linearGradient></defs>
 <rect width="96" height="96" rx="21" fill="url(#g)"/>
-<g fill="none" stroke="#0b1216" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><rect x="32" y="32" width="32" height="32" rx="4"/><path d="M40 32v-9M56 32v-9M40 73v-9M56 73v-9M32 40h-9M32 56h-9M73 40h-9M73 56h-9"/></g>
+<g fill="none" stroke="#0b1216" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><rect x="17" y="17" width="62" height="62" rx="5" fill="#0b1216" stroke="none"/><rect x="29" y="31" width="18" height="18" rx="2" fill="#6cc3dc" stroke="none"/><path d="M33.5 31v-4M33.5 49v4M38.0 31v-4M38.0 49v4M42.5 31v-4M42.5 49v4M29 35.5h-4M47 35.5h4M29 40.0h-4M47 40.0h4M29 44.5h-4M47 44.5h4" stroke="#6cc3dc" stroke-width="3" stroke-linecap="butt"/><g stroke="#6cc3dc" stroke-linecap="butt" stroke-width="4"><path d="M61 25v30M69 25v30"/><path d="M25 64h8M37 64h20M25 72h8M37 72h20"/></g><rect x="62" y="62" width="10" height="10" rx="1.5" fill="#6cc3dc" stroke="none"/></g>
 </svg>
