@@ -12,7 +12,7 @@
 
 ### Ayarlar
 
-- [cs2-bios-settings](https://github.com/cullewie/cs2-bios-settings): ölçülmüş BIOS, Windows ve ekran kartı ayarları
+- [cs2bench](https://github.com/cullewie/cs2bench): ölçülmüş BIOS, Windows ve ekran kartı ayarları
 - [CS-CROSSHAIR](https://github.com/cullewie/CS-CROSSHAIR): çift crosshair
 - [cs2-practice](https://github.com/cullewie/cs2-practice): antrenman konfigi
 - [alienware2523hf](https://github.com/cullewie/alienware2523hf): AW2523HF ICC renk profili
