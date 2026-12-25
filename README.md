@@ -1,20 +1,32 @@
 <p align="center"><img src="banner.gif" width="100%" alt="cullewie"></p>
 
-<p align="center">CS2 için Windows ve PC ayarları</p>
+<p align="center"><b>CS2 için Windows ve PC ayarları</b></p>
 
-### Araçlar
+<table>
+<tbody><tr>
+<td width="70" align="center"><a href="https://github.com/cullewie/cullewie-s-progress"><img src="img/progress.svg" width="44" alt=""></a></td>
+<td width="760"><a href="https://github.com/cullewie/cullewie-s-progress"><b>cullewie's progress</b></a><br>Format sonrası Windows 11'i tek komutla oyuna hazırlar.</td>
+</tr></tbody>
+<tbody><tr>
+<td width="70" align="center"><a href="https://github.com/cullewie/cullewie-s-apps"><img src="img/apps.svg" width="44" alt=""></a></td>
+<td width="760"><a href="https://github.com/cullewie/cullewie-s-apps"><b>cullewie's apps</b></a><br>Windows'u hazırlar, seçilen uygulamaları üreticisinden kurar.</td>
+</tr></tbody>
+<tbody><tr>
+<td width="70" align="center"><a href="https://github.com/cullewie/cs2bench"><img src="img/bench.svg" width="44" alt=""></a></td>
+<td width="760"><a href="https://github.com/cullewie/cs2bench"><b>cs2bench</b></a><br>CS2 ayarlarının gecikmeye etkisini ölçer. Sonuçlar ve ham veri içindedir.</td>
+</tr></tbody>
+<tbody><tr>
+<td width="70" align="center"><a href="https://github.com/cullewie/bios-checker"><img src="img/bios.svg" width="44" alt=""></a></td>
+<td width="760"><a href="https://github.com/cullewie/bios-checker"><b>cullewie's BIOS checker</b></a><br>BIOS ayarlarını okur ve şu anki değerlerini gösterir.</td>
+</tr></tbody>
+<tbody><tr>
+<td width="70" align="center"><a href="https://github.com/cullewie/CS-CROSSHAIR"><img src="img/crosshair.svg" width="44" alt=""></a></td>
+<td width="760"><a href="https://github.com/cullewie/CS-CROSSHAIR"><b>CS-CROSSHAIR</b></a><br>CS2 için çift crosshair.</td>
+</tr></tbody>
+<tbody><tr>
+<td width="70" align="center"><a href="https://github.com/cullewie/cs2-practice"><img src="img/practice.svg" width="44" alt=""></a></td>
+<td width="760"><a href="https://github.com/cullewie/cs2-practice"><b>cs2-practice</b></a><br>CS2 antrenman konfigi.</td>
+</tr></tbody>
+</table>
 
-| | |
-|---|---|
-| [**cullewie's progress**](https://github.com/cullewie/cullewie-s-progress) | Format sonrası Windows'u tek komutla oyuna hazırlar. |
-| [**cullewie's apps**](https://github.com/cullewie/cullewie-s-apps) | Oyun için gereken uygulamaları tek komutla, üreticisinden kurar. |
-| [usb-ps-disable](https://github.com/cullewie/usb-ps-disable) | Aygıtların güç tasarrufunu tek komutla kapatır. |
-
-### Ayarlar
-
-- [cs2bench](https://github.com/cullewie/cs2bench): ölçülmüş BIOS, Windows ve ekran kartı ayarları
-- [CS-CROSSHAIR](https://github.com/cullewie/CS-CROSSHAIR): çift crosshair
-- [cs2-practice](https://github.com/cullewie/cs2-practice): antrenman konfigi
-- [alienware2523hf](https://github.com/cullewie/alienware2523hf): AW2523HF ICC renk profili
-
-<p align="center"><sub>Ryzen 7 9800X3D · RTX 5070 Ti · DDR5-8000 · AW2523HF 360 Hz</sub></p>
+<p align="center">Ryzen 7 9800X3D · RTX 5070 Ti · DDR5-8000 · AW2523HF 360 Hz</p>
