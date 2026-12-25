@@ -21,7 +21,7 @@
 </tr></tbody>
 <tbody><tr>
 <td width="70" align="center"><a href="https://github.com/cullewie/CS-CROSSHAIR"><img src="img/crosshair.svg" width="44" alt=""></a></td>
-<td width="760"><a href="https://github.com/cullewie/CS-CROSSHAIR"><b>CS-CROSSHAIR</b></a><br>CS2 için çift crosshair.</td>
+<td width="760"><a href="https://github.com/cullewie/CS-CROSSHAIR"><b>CS-CROSSHAIR</b></a><br>Nokta ve artı crosshair, tek tuşla geçiş.</td>
 </tr></tbody>
 <tbody><tr>
 <td width="70" align="center"><a href="https://github.com/cullewie/cs2-practice"><img src="img/practice.svg" width="44" alt=""></a></td>
